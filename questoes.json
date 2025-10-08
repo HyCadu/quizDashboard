@@ -1,0 +1,561 @@
+[
+  {
+    "id": 1,
+    "categoria": "UA",
+    "pergunta": "Atualmente, são encontrados diversos exemplos de visualizações apresentando dados de maneira dinâmica e interativa para as mais variadas áreas, como Meteorologia, Medicina ou Biologia. Essa ampla utilização ficou em maior evidência após o ano 2000. Identifique quais fatores podem ser considerados como influenciadores para esse acontecimento.\nI. Aumento do volume de dados.\nII. Ampliação da capacidade computacional.\nIII. Popularização da Internet.\nIV. Redução dos custos de infraestrutura operacional.",
+    "respostas": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "I, II e III, apenas.",
+      "I, II e IV, apenas.",
+      "I, II, III e IV."
+    ],
+    "respostaCorreta": "I, II e III, apenas.",
+    "justificativa": "No fim do século XX, a visualização de dados se estabeleceu como uma área de pesquisa madura. Logo, o uso de recursos de visualização de dados passou a aparecer nas mais variadas áreas de domínio. Entre as principais razões, podem ser listadas a ampliação da capacidade computacional e a popularização da Internet, pois novos recursos foram desenvolvidos para deixar as visualizações mais interativas e acessíveis aos usuários, principalmente pela motivação para uma compreensão dos dados, da disponibilidade e do volume cada vez maior. A questão de redução dos custos de infraestrutura operacional é um ponto relativo, pois em alguns casos as empresas passaram a investir mais recursos para aquisição de equipamentos, criação de setores especializados e capacitação de equipes para trabalharem com as novas demandas de análise de dados. Mesmo considerando indivíduos realizando o desenvolvimento de maneira autônoma, novamente esse não seria um fator que poderia ser indicado como influenciador principal."
+  },
+  {
+    "id": 2,
+    "categoria": "UA",
+    "pergunta": "Considerando não apenas o aumento no volume dos dados disponíveis, mas também uma maior complexidade para interpretação desses conjuntos sob análise, a visualização de dados surge como uma alternativa para tornar o processo de descoberta do conhecimento mais efetivo. Durante o desenvolvimento de novas visualizações de dados, algumas armadilhas podem ser ressaltadas de maneira prejudicial para o resultado. Identifique qual alternativa descreve corretamente uma dessas situações.",
+    "respostas": [
+      "Exibir relacionamentos relevantes para os dados.",
+      "Utilizar técnicas de visualização muito antigas ou muito novas.",
+      "Utilizar modos de interação dinâmicos.",
+      "Gerar visualizações de difícil interpretação.",
+      "Considerar as necessidades e características dos usuários."
+    ],
+    "respostaCorreta": "Gerar visualizações de difícil interpretação.",
+    "justificativa": "A visualização de dados exige cuidado durante seu planejamento e sua implementação. Em relação ao escopo do design dos dados, é preciso se atentar para exibir relacionamentos relevantes aos dados em análise. Além disso, durante o design visual, podem ser escolhidas técnicas que sejam antigas ou novas. O ponto-chave é que sejam consideradas as capacidades perceptivas dos usuários, de maneira a evitar que as visualizações desenvolvidas sejam de difícil interpretação. Em relação ao design de interface, é de fundamental importância considerar modos de interação dinâmicos e adequados. Por fim, também é preciso compreender os usuários-alvo dessa visualização, sendo que devem ser consideradas suas necessidades e características."
+  },
+  {
+    "id": 3,
+    "categoria": "UA",
+    "pergunta": "Conseguir montar uma linha do tempo 100% fidedigna aos eventos que compreendem toda a história da visualização de dados é uma tarefa impossível. Afinal, em tempos mais remotos, não tínhamos justamente o compartilhamento das informações de maneira globalizada, tampouco condições para registrar e conservar todo o material desenvolvido. Mesmo assim, encontramos publicações que apresentam exemplos de peças significativas que ajudam a acompanhar a evolução histórica para visualização de dados. Baseado nesses registros, é correto afirmar que:",
+    "respostas": [
+      "as imagens têm sido usadas para comunicação de informações pelo homem desde a formalização da linguagem escrita.",
+      "as primeiras representações gráficas de informações quantitativas só surgiram após 1500.",
+      "técnicas de visualização de dados ainda utilizadas atualmente, como o gráfico de pizza, o gráfico de barras e os histogramas só surgiram durante a considerada era de ouro - após 1850.",
+      "mesmo as visualizações consideradas mais brilhantes para seu tempo, ainda dependiam de elementos textuais para seu entendimento como o domínio do idioma de origem.",
+      "o renascimento da visualização foi influenciado por trabalhos de pesquisadores, como Turkey, e pelo processamento computacional de dados estatísticos, a partir de 1957."
+    ],
+    "respostaCorreta": "o renascimento da visualização foi influenciado por trabalhos de pesquisadores, como Turkey, e pelo processamento computacional de dados estatísticos, a partir de 1957.",
+    "justificativa": "As imagens têm sido usadas para comunicação de informações pelo homem muito antes da formalização da linguagem escrita. No entanto, os registros para as primeiras representações gráficas de informações quantitativas só surgiram por volta do século X. Depois, é interessante notar que muitas técnicas de visualização ainda amplamente utilizadas como os gráficos de barra, pizza, linhas, etc. - foram criadas há mais de 200 anos. As visualizações consideradas diferenciadas, ou até brilhantes para seu tempo, foram aquelas que apresentaram elementos temáticos e recursos que facilitaram a percepção e o entendimento de um conjunto de dados de maneira mais democrática, como o clássico exemplo do mapa para a marcha de Napoleão, em 1812-1813. Por fim, o renascimento da visualização de dados é marcado pelo período de 1950-1975 pela influência de pesquisadores, tais como Turkey, Bertin e Benzécri e em decorrência do processamento computacional de dados estatísticos, que começou em 1957, com a criação da linguagem de programação FORTRAN. Posteriormente, com as novas possibilidades de construir formas gráficas antigas e novas pelos recursos computacionais."
+  },
+  {
+    "id": 4,
+    "categoria": "UA",
+    "pergunta": "O processo de tomada de decisão nas empresas e na nossa sociedade, em geral, está cada vez mais orientado a dados. Para fornecer as informações necessárias a essas atividades, a análise de dados é cada vez mais requisitada. De maneira a organizar essas atividades e ter um entendimento do fluxo de trabalho, alguns processos são definidos, como o de descoberta do conhecimento em banco de dados. Considerando o escopo da visualização de dados, identifique a alternativa correta para o processo que caracteriza seu fluxo (entrada, fases intermediárias e saída) e sua relação com outras áreas do conhecimento.",
+    "respostas": [
+      "Os processos de análise de dados têm características particulares, mas em comum todos têm o fato de iniciarem pelos dados e terminarem nos usuários.",
+      "Os processos de análise de dados têm fases distintas, mas em comum todos utilizam a visualização de dados.",
+      "Apesar de ser uma área multidisciplinar, a visualização de dados geralmente não faz parte de um processo maior do que esteja relacionado a outras áreas do conhecimento.",
+      "Por utilizar gráficos para exibir informações por meio de imagens, a visualização de dados segue o processo definido para computação gráfica.",
+      "Todos os processos de análise de dados apresentam uma etapa formal identificada por visualização, visualização da informação ou visualização de dados."
+    ],
+    "respostaCorreta": "Os processos de análise de dados têm características particulares, mas em comum todos têm o fato de iniciarem pelos dados e terminarem nos usuários.",
+    "justificativa": "Ao mesmo tempo que o processo da visualização de dados pode ser descrito de maneira independente, a visualização geralmente faz parte de um processo maior, que está relacionado a outras áreas do conhecimento, como na descoberta do conhecimento em banco de dados. Esses processos têm características particulares, mas há algumas coincidências. O que todos têm em comum é o fato de iniciarem pelos dados e terminarem nos usuários. Por fim, por mais que se tenha discutido a importância da visualização de dados, pode ocorrer de algum processo de análise de dados não utilizar visualização (exemplos de análises somente baseadas em resultados da computação de algoritmos ou puramente numéricas/textuais). Em outros casos, eles podem utilizar, só não identificam de maneira explícita, por meio de uma fase rotulada como visualização (nem suas possíveis variações)."
+  },
+  {
+    "id": 5,
+    "categoria": "UA",
+    "pergunta": "A interface do usuário consiste em componentes, alguns dos quais lidam com dados que precisam ser inseridos, apresentados, monitorados, analisados e computados. Esses componentes da interface do usuário geralmente são inseridos por meio de caixas de diálogo, mas podem ser representações visuais dos dados para facilitar as seleções exigidas pelo usuário. Por exemplo, se tivermos dados da população de 15 cidades do Brasil, podemos estabelecer que o número correspondente ao total de habitantes para cada cidade aparecerá no eixo x, e considerando um objeto gráfico em forma de barra, cada barra apresentará uma cor diferente de acordo com a região na qual a cidade pertence. Qual etapa do processo de visualização de dados, descrita por Telea (2015), refere-se à descrição do exemplo?",
+    "respostas": [
+      "Importar.",
+      "Filtrar.",
+      "Mapear.",
+      "Tornar (renderizar).",
+      "Visualização."
+    ],
+    "respostaCorreta": "Mapear.",
+    "justificativa": "No processo da visualização de dados descrito por Telea (2015), os dados são o ponto de início do fluxo. Assim, é descrita uma etapa para 'importar' os dados disponíveis. Com base no conjunto de dados, ocorrerá um processo para 'filtrar' esses dados. Na sequência, será feita a atividade de 'mapear' esses dados, transformados e enriquecidos para um mapeamento abstrato de como eles devem ser representados visualmente. Com a forma definida, chega a hora de 'tornar (renderizar)' esses dados para gerar a imagem final para o usuário."
+  },
+  {
+    "id": 6,
+    "categoria": "UA",
+    "pergunta": "É preciso entender que os dados gerados pelos sistemas precisam ser unificados e centralizados. Os sistemas de apoio à decisão cruzam dados de diferentes softwares, setores e até mesmo períodos específicos de tempo. Esses sistemas não foram projetados para centralizar todas as informações. Que tecnologia é responsável por centralizar os dados dos vários sistemas da organização?",
+    "respostas": [
+      "Data Mining.",
+      "Data Warehousing.",
+      "SWOT (Strenghts, Weaknesses, Opportunities and Threats).",
+      "PDCA (Plan-Do-Check-Act).",
+      "Modelo Canvas."
+    ],
+    "respostaCorreta": "Data Warehousing.",
+    "justificativa": "O Data Warehouse contém diversas regras de negócios, definindo diretrizes para a utilização dos dados centralizados. Responsável por centralizar os dados dos vários sistemas da organização. Após a centralização dos dados, a instituição pode utilizar o Data Mining, que utiliza da inteligência artificial para explorar banco de dados em busca de padrões e informações úteis para auxiliar na tomada de decisão. As ferramentas SWOT, CANVAS e PDCA são para o planejamento estrategico da instituição: por meio delas é possivel criar um plano de ação para que a organização alcance os seus objetivos. Dentro do plano de ação é possivel incluir como fator de diferencial competitivo o Data Warehouse e Data Mining."
+  },
+  {
+    "id": 7,
+    "categoria": "UA",
+    "pergunta": "As empresas estão em constante busca por inovar em seus processos, procurando reduzir custos e aumentar os lucros. É um desafio que exige um conhecimento de mercado, técnicas e ferramentas para auxiliar em todas as etapas de gerenciamento dos negócios. É necessaria a criação de métricas para alinhamento da organização, independente da função hierarquica. Qual ferramenta do Bl que utiliza de quatro etapas essenciais para estabelecer metas ?",
+    "respostas": [
+      "Gerenciamento pelas Diretrizes (GPD).",
+      "Power BI.",
+      "SWOT.",
+      "SMART.",
+      "PDCA."
+    ],
+    "respostaCorreta": "Gerenciamento pelas Diretrizes (GPD).",
+    "justificativa": "Abordagem sistemática que surgiu no Japão em 1970 para gerenciar mudanças em processos organizacionais. O GPD é um sistema que analisa o ambiente institucional atual da empresa, utiliza a missão, valores e crenças para criar diretrizes e direcionar o caminho que a empresa precisa seguir. Essa ferramenta possibilita a criação de estratégias em nível global, independente da função hierárquica, as diretrizes propostas utilizam o esforço em conjunto de todos os setores da empresa. As quatro etapas são escolha do objetivo, alinhamento da organização, implementação e melhorias. O SWOT, PDCA, Power BI e SMART são frequentemente usadas no planejamento estratégico, utilizam fases para a análise da instituição, não sendo responsáveis por criarem diretrizes específicas. Sendo o Power BI, responsável por fornecer uma visão holística sobre as métricas importantes para o negócio."
+  },
+  {
+    "id": 8,
+    "categoria": "UA",
+    "pergunta": "As instituições precisam lidar diariamente com uma quantidade expressiva de dados, gerados nos mais diversos setores, seja financeira, contábil, logística, marketing, dentre outras. A organização precisa ordenar e analisar esses dados para identificar necessidades e recomendar soluções. O BI é uma abordagem que combina tecnologias, ferramentas e métodos que buscam atingir as metas de negócios por meio do melhor uso dos dados existentes, auxiliando a tomada de decisão eficiente. A respeito dos aspectos estruturais e tecnológicos das ferramentas de BI, considere as seguintes afirmativas:\n1. Para análise dos dados do Bl, é necessária uma interface entre máquina eo usuário para facilitar a interpretação dos dados, o ETL é uma tecnologia para processamento e preparação de informações para posterior análise.\n2. O Data Warehousing (DW) é baseado no processo de extração, transformação e carga. O principal benefício do processamento do DW é poder trabalhar apenas com dados específicos, para determinado contexto, sua interface está mais próxima do usuário final.\n3. A mineração de dados facilita a visualização dos dados, criando interfaces estruturadas em forma de: gráficos, tabelas, diagramas, mapas infográficos e painéis.\n4. Durante a análise de Bl, os dados são organizados utilizando o princípio multidimensional. Sendo possível a análise por diferentes perspectivas utilizando o OLAP.\nAssinale a alternativa correta.",
+    "respostas": [
+      "Somente a afirmativa 1 é verdadeira.",
+      "Somente a afirmativa 2 é verdadeira.",
+      "Somente as afirmativas 2 e 4 são verdadeiras.",
+      "Somente as afirmativas 3 e 4 são verdadeiras.",
+      "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    ],
+    "respostaCorreta": "Somente as afirmativas 2 e 4 são verdadeiras.",
+    "justificativa": "O Data Warehousing (DW) é baseada no processo de extração, transformação e carga, sendo responsável por centralizar os dados dos vários sistemas da organização. Não cabe ao DW trabalhar com dados específicos, os data smarts são atribuídos para essa atividade. O OLAP é uma representação conceitual multidimensional que facilita a comunicação entre a máquina e o usuário. o ETL não é uma interface, é conjunto de técnicas ou métodos para implementar o processo de transferência de dados de diversas fontes para uma aplicação centralizada (armazenamento de dados). Por meio da inteligência artificial, o data mining ou mineração de dados, busca padrões e informações úteis para auxiliar na tomada de decisão. Posteriormente, são empregadas ferramentas para a visualização dos dados."
+  },
+  {
+    "id": 9,
+    "categoria": "UA",
+    "pergunta": "Um conjunto de conhecimentos (teorias, metodologias, abordagens, processos) aplicados ao negócio que, com o auxílio dos sistemas de informação, as empresas podem melhorar as regras de negócios rapidamente, já que as ferramentas atuais fornecem os dados diariamente e dão suporte à tomada de decisão. Esse conceito é definido por:",
+    "respostas": [
+      "Sistemas da informação.",
+      "Business Intelligence (BI).",
+      "Balanced ScoreCard (BSC).",
+      "Análise de negócios.",
+      "Gerenciamento pelas Diretrizes"
+    ],
+    "respostaCorreta": "Business Intelligence (BI).",
+    "justificativa": "É mais do que uma ferramenta analítica, é um conjunto de técnicas para obter informações que podem ser utilizadas para solucionar problemas de gerenciamento, planejamento, monitoramento, desempenho e execução de ações para a instituição. Sistemas da informação, análise de negócios, Gerenciamento pelas Diretrizes e Balanced ScoreCard (BSC) são ferramentas do business intelligence."
+  },
+  {
+    "id": 10,
+    "categoria": "UA",
+    "pergunta": "Atualmente, não existe um modelo único para o processo de mineração de dados, é um campo em constante evolução e está diretamente ligadao ao avanço tecnológico. Os modelos mais conhecidos são ASUM-DM (Analytics Solutions Unified Method for Data Mining/Predictive Analytics) (IBM, 2016), CRISP-DM (Crossindustry standard process for data mining) (CHAPMAN et al, 2000, p.3), KDD (Knowledge discovery in databases)(LAROSE, 2004, p.3) e SEMMA (Sample, Explore, Modify, Model, Assess)( Fayyad et al. 1996). O modelo CRISP-DM é o mais utilizado, a sua metodologia utiliza fases cíclicas para a análise e mineração de dados, sendo elas:",
+    "respostas": [
+      "Específico, Mensurável, Atingível, Relevante, Temporizável, Fase de avaliação e Fase de Implantação.",
+      "Fase de Entendimento e Pesquisa dos Dados, Fase de entendimento dos dados, Fase de Preparação dos Dados, Fase de modelagem, Fase de avaliação e Fase de Implantação.",
+      "Forças, Fraquezas, Oportunidades, Ameaças, Fase de Entendimento e Pesquisa dos Dados, Fase de modelagem, Fase de avaliação e Fase de Implantação.",
+      "Planejamento, execução, check e act.",
+      "Proposição de valor, Segmentos de cliente, Canais, Relacionamento com clientes, Recursos principais."
+    ],
+    "respostaCorreta": "Fase de Entendimento e Pesquisa dos Dados, Fase de entendimento dos dados, Fase de Preparação dos Dados, Fase de modelagem, Fase de avaliação e Fase de Implantação.",
+    "justificativa": "O modelo CRISP-DM utiliza 6 fases cíclicas, sendo elas: fase de entendimento e pesquisa dos dados, fase de entendimento dos dados, fase de preparação dos dados, fase de modelagem, fase de avaliação e fase de implantação. Cada letra da palavra SMART corresponde a uma fase que a instituição precisa adotar para avaliar os seus indicadores, sendo elas: específico, mensurável, atingível, relevante e temporizável. Forças, fraquezas, oportunidades e ameaças são as fases da ferramenta SWOT. O PDCA (planejamento, execução, check e act). Também conhecido como ciclo de Shewhart ou ciclo de Deming, o seu desenvolvimento é baseado em ações ágeis, tornando as metas e objetivos claros e eficientes. As métricas proposição de valor, segmentos de cliente, canais, relacionamento com clientes e recursos principais fazem parte dos 9 blocos do modelo Canvas."
+  },
+  {
+    "id": 11,
+    "categoria": "UA",
+    "pergunta": "A função de densidade de probabilidade pode indicar a qualidade de um instrumento de medição. Considerando que um engenheiro utilizou dois instrumentos diferentes para realizar 50 medições de uma determinada grandeza em um processo em que o valor real da grandeza era de 10 unidades, o seguinte gráfico foi obtido: https://statics-marketplace.plataforma.grupoa.education/sagah/b5d87d19-dec0-43ea-84c3-c1e5ea89d5fa/a725d769-e0ab-4085-bcba-8366c7314eb9.jpg\nAssinale a alternativa que apresenta corretamente o que pode ser determinado acerca dos instrumentos utilizados.",
+    "respostas": [
+      "O instrumento 2 apresenta uma precisão maior, quando comparado com o instrumento 1.",
+      "O instrumento 1, apesar de ser preciso, é tendencioso.",
+      "O instrumento 2 é tendencioso, apesar de ter uma maior precisão.",
+      "O instrumento 1 é tendencioso e apresenta menor precisão que o instrumento 2.",
+      "Os instrumentos apresentam a mesma precisão, mas o instrumento 2 é tendencioso."
+    ],
+    "respostaCorreta": "O instrumento 1, apesar de ser preciso, é tendencioso.",
+    "justificativa": "Ao se observar o gráfico, é possível perceber que a dispersão do instrumento 1 é menor. Isso indica que esse instrumento apresenta uma maior precisão maior, quando comparado ao instrumento 2. Contudo, o valor real da grandeza é de 10 unidades, e a média do instrumento 1 é de 12. Dessa forma, conclui-se que o instrumento 1 é tendencioso."
+  },
+  {
+    "id": 12,
+    "categoria": "UA",
+    "pergunta": "O desvio-padrão é a medida da dispersão das amostras de uma população. Determinar o desvio das medições é importante para conhecer a performance do instrumento de medição ou avaliar a instabilidade do processo. Em um processo, foi obtida a seguinte tabela: https://statics-marketplace.plataforma.grupoa.education/sagah/47be6f75-46fb-4e2f-bfdc-570b4ac3b057/489ba969-d79f-4b04-b81e-59154359cf47.jpg\nComplete a tabela e determine o desvio-padrão das amostras coletadas.",
+    "respostas": [
+      "O desvio-padrão é de 2,102V.",
+      "O desvio-padrão é de 1,505V.",
+      "O desvio-padrão é de 0,333V.",
+      "O desvio-padrão é de 1,205V.",
+      "O desvio-padrão é de 0,7077V."
+    ],
+    "respostaCorreta": "O desvio-padrão é de 0,7077V.",
+    "justificativa": "Não há justificativa explícita no documento para esta pergunta, apenas a resposta correta."
+  },
+  {
+    "id": 13,
+    "categoria": "UA",
+    "pergunta": "A correlação é uma medida muito utilizada para entender como as variáveis de um processo se relacionam. Ao levantar os dados de um processo, um engenheiro obteve a seguinte tabela de valores: https://statics-marketplace.plataforma.grupoa.education/sagah/98602e28-27d0-4fdf-8f04-1dee52c913f5/4658d2da-2af1-4853-88a7-cbd78154249f.jpg\nDetermine o valor do coeficiente de correlação para esse processo.",
+    "respostas": [
+      "$r=-0,95.$",
+      "$r=0$.",
+      "$r=0.95.$",
+      "$r=1,2$",
+      "$r=0,5$"
+    ],
+    "respostaCorreta": "$r=0.95.$",
+    "justificativa": "Não há justificativa explícita no documento para esta pergunta, apenas a resposta correta."
+  },
+  {
+    "id": 14,
+    "categoria": "UA",
+    "pergunta": "Por meio dos conceitos fundamentais de estatística, é possível estimar a grandeza física em um processo. Assim, conhecer esses fundamentos é de grande importância para entender conceitos mais avançados de estatística presentes em instrumentação industrial. Considere a tabela a seguir com as medições realizadas em um motor industrial e calcule a média, a mediana e a moda dessas medições. Após, assinale a alternativa que contém os resultados corretos. https://statics-marketplace.plataforma.grupoa.education/sagah/79d350c1-1731-4288-bb25-0c6b39850921/9ef9982c-7f2a-4f1a-8d6f-3054a36fad39.jpg",
+    "respostas": [
+      "Média: 55,75; mediana: 65; moda: 65.",
+      "Média: 51; mediana: 53,5; moda: 65.",
+      "Média: 60; mediana: 57; moda: 29.",
+      "Média: 55; mediana: 29; moda: 57.",
+      "Média: 52,28; mediana: 57; moda: 57."
+    ],
+    "respostaCorreta": "Média: 52,28; mediana: 57; moda: 57.",
+    "justificativa": "Não há justificativa explícita no documento para esta pergunta, apenas a resposta correta."
+  },
+  {
+    "id": 15,
+    "categoria": "UA",
+    "pergunta": "Ao esboçar o gráfico das variáveis de entrada e saída do sistema, pode-se afirmar as características do sistema no que tange à correlação das variáveis. Observe o gráfico a seguir. https://statics-marketplace.plataforma.grupoa.education/sagah/0b47da27-9967-4871-a716-db2cea076063/225782d8-01b9-45ea-80bd-8018f28f50d7.jpg\nConsiderando o gráfico acima, assinale a alternativa que apresenta a afirmação correta quanto ao coeficiente de correlação.",
+    "respostas": [
+      "O coeficiente de correlação é nulo.",
+      "O coeficiente de correlação é negativo.",
+      "O coeficiente de correlação é positivo.",
+      "Nada pode ser afirmado sobre o coeficiente de correlação.",
+      "O coeficiente de correlação é exatamente 1."
+    ],
+    "respostaCorreta": "O coeficiente de correlação é positivo.",
+    "justificativa": "De acordo com o gráfico, pode-se constatar que, ao aumentar o valor da variável independente, a variável dependente também teu seu valor aumentado. Contudo, existem pontos em que isso não ocorre, o que indica que a relação é positiva e menor que 1. Se o coeficiente de correlação fosse nulo, haveria uma grande dispersão dos valores ao longo do gráfico, sem que fosse possível observar uma correlação entre as variáveis. Já um coeficiente negativo apresentaria um comportamento inversamente proporcional entre as variáveis, de modo que, ao aumentar o valor de uma variável, o valor da outra diminuiria. Além disso, não se pode afirmar que o valor do coeficiente é exatamente 1, uma vez que isso indicaria uma relação perfeita entre as variáveis. Observe que existem pontos no gráfico em que a variável independente cresce, porém a variável dependente diminui."
+  },
+  {
+    "id": 16,
+    "categoria": "UA",
+    "pergunta": "O objetivo da Bl ou inteligência de negócios consiste em possibilitar que os dados sejam acessados de forma interativa, permitindo a sua manipulação de modo a proporcionar que gestores e analistas sejam capazes de identificar vantagens competitivas para uma empresa, envolvendo tanto a busca por alternativas para solucionar um problema quanto a identificação por novas oportunidades de negócio. Para desenvolver um sistema Bl, torna-se necessário conhecer a arquitetura Bl e os principais componentes de um sistema BI. Sobre esses conceitos, é correto afirmar que:",
+    "respostas": [
+      "o componente Exploração de Dados realiza uma análise Bl ativa, dispensando a intervenção de um analista ou gestor.",
+      "o componente Mineração de Dados executa uma análise Bl passiva, necessitando da intervenção humana, como, por exemplo, dos analistas.",
+      "as ferramentas de extração e transformação de dados ETL processam informações oriundas do DW.",
+      "as metodologias, tais como a análise multidimensional ou a análise de séries temporais, são implementadas nos sistemas de informação.",
+      "o componente DW recebe dados oriundos dos sistemas de informação e dados externos não estruturados."
+    ],
+    "respostaCorreta": "o componente DW recebe dados oriundos dos sistemas de informação e dados externos não estruturados.",
+    "justificativa": "De fato, o componente DW recebe dados dos sistemas de informação, tais como o ERP, e dados externos não estruturados como, por exemplo, os dados de e-mails. O componente Exploração de Dados realiza uma análise Bl passiva, envolvendo, por exemplo, consultas, sistemas de relatório e métodos estatísticos, necessitando da intervenção humana para elaborar uma hipótese sobre um problema ou critérios de intervenção dos dados. O componente Mineração de Dados implementa uma análise BI ativa, incluindo modelos matemáticos para o reconhecimento de padrões e dispensando a necessidade da intervenção humana na formulação de hipóteses. As ferramentas de extração e transformação de dados ETL processam informações oriundas dos sistemas de informação e de dados externos, e não do DW. Na arquitetura BI, as metodologias, tais como a análise multidimensional ou a análise de séries temporais, são aplicadas no conjunto de dados disponibilizados pelo DW, e não nos sistemas de informação."
+  },
+  {
+    "id": 17,
+    "categoria": "UA",
+    "pergunta": "Ao empregar SADs com funcionalidades de Bl, uma empresa pode adquirir vantagens competitivas. Existem quatro tipos de vantagens competitivas que podem ser classificadas de acordo com os tipos de sistemas Bl, sendo eles os sistemas de informação, as técnicas de mineração de dados (Data Mining), os sistemas de gestão do conhecimento e os sistemas especialistas. Cada uma dessas ferramentas tem características específicas que podem ser alinhadas com o objetivo de projeto de um SAD. Sobre as características e vantagens competitivas proporcionadas por essas ferramentas de Bl, é correto afirmar que:",
+    "respostas": [
+      "a principal característica das técnicas de mineração de dados é a sintetização do conhecimento humano em forma de regras.",
+      "os sistemas de gestão do conhecimento proporcionam a vantagem competitiva de possibilitar que os gestores tenham acesso às informações relevantes e precisas.",
+      "os sistemas especialistas resultam na vantagem competitiva da empresa criar uma memória institucional que retrata o conhecimento coletivo da empresa.",
+      "os sistemas de informação possibilitam a vantagem competitiva de descobrir padrões e relações nos dados que podem ser usados para melhorar a qualidade das decisões.",
+      "a principal característica dos sistemas de informação consiste em integrar, agrupar e formatar dados que podem ser empregados em relatórios."
+    ],
+    "respostaCorreta": "a principal característica dos sistemas de informação consiste em integrar, agrupar e formatar dados que podem ser empregados em relatórios.",
+    "justificativa": "De fato, a principal característica dos sistemas de informação é integrar, agrupar e formatar dados que podem ser empregados em relatórios. A principal característica das técnicas de mineração de dados consiste no emprego de técnicas estatísticas sofisticadas para encontrar padrões, e não na sintetização do conhecimento humano em forma de regras. Os sistemas de gestão do conhecimento proporcionam a vantagem competitiva de gerar valor a partir do capital intelectual existente, e não de possibilitar que os gestores tenham acesso às informações relevantes e precisas. Os sistemas especialistas resultam na vantagem competitiva da empresa salvar e processar conhecimentos especializados, e não de criar uma memória institucional que retrata o conhecimento coletivo da empresa. Os sistemas de informação possibilitam a vantagem competitiva de fornecer informações relevantes e precisas, e não de descobrir padrões e relações nos dados que podem ser usados para melhorar a qualidade das decisões."
+  },
+  {
+    "id": 18,
+    "categoria": "UA",
+    "pergunta": "Para criar um projeto de Bl em uma empresa, existe um processo de três passos que envolve a criação de um plano de Bl, o emprego da gestão do conhecimento (KM - Knowledge Management) e a implantação da inteligência competitiva (CI Competitive Intelligence). Sobre esse processo e os conceitos envolvidos, é correto afirmar que:",
+    "respostas": [
+      "por meio da aplicação da Cl, a empresa pode identificar e explorar novos nichos de mercado, aproveitando vantagens competitivas.",
+      "por meio do passo de criação do plano de BI, a empresa constrói uma memória institucional para aprimorar a produtividade dos funcionários.",
+      "por meio da implantação da gestão do conhecimento, a empresa especifica orçamentos de recursos para mensurar o sucesso em atingir objetivos.",
+      "a Cl almeja minimizar eventuais problemas causados pela saída de funcionários altamente especializados.",
+      "no emprego da gestão do conhecimento, a empresa define as diretrizes que refletem seus objetivos ao aplicar a BI."
+    ],
+    "respostaCorreta": "por meio da aplicação da Cl, a empresa pode identificar e explorar novos nichos de mercado, aproveitando vantagens competitivas.",
+    "justificativa": "Por meio da aplicação da Cl, a empresa pode, de fato, identificar e explorar novos nichos de mercado, pois as técnicas de análise de dados da Bl podem fornecer indícios sobre nichos ainda não explorados, fazendo com que a empresa explore vantagens competitivas. No emprego da gestão do conhecimento, a empresa constrói uma memória institucional para aprimorar a produtividade dos funcionários. A definição das diretrizes que refletem seus objetivos ao aplicar a BI ocorre por meio do passo de criação do plano de BI. Pela implantação da gestão do conhecimento, a empresa representa o conhecimento coletivo e compartilhado dos funcionários na empresa, não especificando orçamentos de recursos para mensurar o sucesso da empresa em atingir objetivos, visto que essas atividades são realizadas no plano de BI. A KM, e não a CI, almeja minimizar eventuais problemas causados pela saída de funcionários altamente especializados."
+  },
+  {
+    "id": 19,
+    "categoria": "UA",
+    "pergunta": "O conceito de Bl evoluiu com base no uso de tecnologias empregadas para analisar dados empresariais. Hoje, o termo Bl é usado como referência a um arcabouço composto por um conjunto de arquiteturas, ferramentas, aplicações e metodologias. Sobre as tecnologias que compõem o termo Bl e sua evolução, é correto afirmar que:",
+    "respostas": [
+      "os SIEs surgiram como uma alternativa para eliminar a necessidade da existência de vários sistemas nas instituições.",
+      "os sistemas ERPs emergiram para contornar a necessidade dos gestores em separar de forma física e lógica os dados.",
+      "a mineração de dados surgiu para eliminar problemas relacionados com o armazenamento não padronizado que resulta na inconsistência de dados.",
+      "a computação em nuvem surgiu com o objetivo de capturar o conhecimento dos especialistas e traduzi-los para estruturas processáveis.",
+      "o termo Bl emergiu como uma referência aos SADs que eram projetados para empregar DW."
+    ],
+    "respostaCorreta": "o termo Bl emergiu como uma referência aos SADs que eram projetados para empregar DW.",
+    "justificativa": "O termo BI, de fato, surgiu nos anos 2000 como uma referência aos SADs projetados para empregar informações advindas de DW. Os SIEs surgiram para atender àas necessidades específicas dos executivos no processo de auxílio na tomada de decisões. Foram os ERPs que surgiram como uma alternativa para eliminar a necessidade da existência de vários sistemas nas instituições e os DW emergiram para contornar a necessidade dos gestores em separar de forma física e lógica os dados. A mineração de dados surgiu para possibilitar análises de dados em busca de um ressignificado às informações previamente armazenadas em bancos de dados. Foram os bancos de dados relacionais (RDBM - Relational Database Management), que consistiram na alternativa para contornar os problemas de inconsistência dos dados. Os sistemas especialistas surgiram com o objetivo de capturar o conhecimento dos especialistas e traduzi-los para estruturas processáveis. A computação em nuvem surgiu para proporcionar que as empresas menores pudessem contratar serviços de análises de dados sob demanda, dispensando a necessidade de manter toda a infraestrutura de Tl necessária."
+  },
+  {
+    "id": 20,
+    "categoria": "UA",
+    "pergunta": "A identificação de fraudes consiste em uma funcionalidade valiosa que pode ser projetada e implementada em um SAD que emprega o conceito de Bl e pode ser utilizada em diferentes domínios, tais como o setor bancário na declaração de imposto de renda e na venda de produtos. Considerando o estudo de caso estudado sobre o SAD projetado para identificar fraudes nas vendas externas de produtos de uma empresa, é correto afirmar que:",
+    "respostas": [
+      "o YAML (Yet Another Markup Language) permitiu a agregação dos códigos em linguagem R apresentados no relatório.",
+      "os Code Chunks foram empregados para especificar as configurações do documento gerado como relatório.",
+      "a função aggregate foi empregada para apresentar um resumo do conjunto de dados usado.",
+      "as vendas fraudadas foram investigadas como transações comerciais com características anômalas.",
+      "por meio da função summary, foi possível identificar os produtos mais caros e os mais baratos."
+    ],
+    "respostaCorreta": "as vendas fraudadas foram investigadas como transações comerciais com características anômalas.",
+    "justificativa": "As vendas fraudadas foram, de fato, investigadas como transações comerciais estranhas e com características anômalas. O YAML permitiu especificar as configurações do documento gerado como relatório e os Code Chunks permitiram a agregação dos códigos em linguagem R apresentados no relatório. A função summary foi empregada para apresentar um resumo do conjunto de dados usado. A função aggregate possibilitou a identificação do preço médio unitário dos produtos, mostrando os produtos mais caros e os mais baratos."
+  },
+  {
+    "id": 21,
+    "categoria": "UA",
+    "pergunta": "O Data Analysis Expressions (DAX) é uma coleção de funções, operadores e constantes que podem ser usados em uma fórmula, ou expressão, para calcular e retornar um ou mais valores. Analise as seguintes afirmativas sobre DAX:\nI - Fórmulas DAX podem executar cálculos complexos que envolvem agregações personalizadas, filtragem e também o uso de valores condicionais.\nII - Algumas funções da DAX fornecem inteligência de tempo, que permite criar cálculos usando intervalos de datas e comparar os resultados em períodos semelhantes.\nIII - DAX é útil para diferentes propósitos, porém os usuários de Excel não podem usar DAX para criar modelos de dados no suplemento Power Pivot.\nIV - As funções de DAX nunca aceitam uma referência de células ou um intervalo como referência, mas aceitam uma coluna ou tabela como referência.\nEstão corretas as afirmativas:",
+    "respostas": [
+      "I, II, III e IV.",
+      "I, II e III.",
+      "I, II e IV.",
+      "II, III e IV.",
+      "I, III e IV."
+    ],
+    "respostaCorreta": "I, II e IV.",
+    "justificativa": "As fórmulas DAX podem executar cálculos complexos que envolvem agregações personalizadas, filtragem e também o uso de valores condicionais, criando fórmulas eficientes e ajudando você a tirar o máximo proveito de seus dados. Além do mais, algumas de suas funções fornecem inteligência de tempo, que permite criar cálculos usando intervalos de datas para realizar a comparação dos resultados em períodos parecidos. E, por fim, as funções de DAX nunca aceitam uma referência de células ou um intervalo como referência, mas aceitam uma coluna ou tabela como referência. O DAX é útil para diferentes propósitos, bem como para usuários de Excel, que podem usar DAX para criar modelos de dados no suplemento Power Pivot."
+  },
+  {
+    "id": 22,
+    "categoria": "UA",
+    "pergunta": "Na era das tecnologias de gestão, as ferramentas de apoio à decisão se tornaram imprescindíveis, inclusive nas organizações públicas. O Power BI é uma dessas ferramentas, a qual permite uma ampla modelagem e análise em tempo real para dar suporte ao mecanismo de decisões, bem como à análise de projetos de uma organização inteira. Analise as seguintes afirmativas sobre essa ferramenta da Microsoft:\nI - O Power BI tem três elementos: o Desktop, o serviço do Power BI e o Mobile, que trabalham em conjunto para permitir que você crie, interaja, compartilhe e consuma seus dados como quiser.\nII - No Power BI, o fluxo de trabalho comum começa no Power BI Desktop quando um relatório é criado.\nIII - Os relatórios são publicados no serviço do Power BI e, depois, podem ser compartilhados para outros usuários que consomem as informações por meio do Power BI Mobile.\nIV - Os blocos de construção básicos no Power BI são: visualizações, conjuntos de dados, análises, painéis e blocos.\nDas afirmativas, estão corretas:",
+    "respostas": [
+      "I, II, III e IV.",
+      "I, II e III.",
+      "II, III e IV.",
+      "I e IV.",
+      "II e IV."
+    ],
+    "respostaCorreta": "I, II e III.",
+    "justificativa": "O Power BI tem três elementos: o Desktop, o serviço do Power Bl e o Mobile, que trabalham em conjunto para permitir que você crie, interaja, compartilhe e consuma seus dados como quiser, e seus relatórios são publicados no serviço; depois, já podem ser compartilhados para outros usuários, que consomem as informações por meio do Power BI Mobile. No Power BI Desktop, o fluxo de trabalho começa quando um relatório é criado. Os blocos de contrução do Power BI são: dashboards, relatórios, pastas de trabalho, conjuntos de dados e fluxos de dados."
+  },
+  {
+    "id": 23,
+    "categoria": "UA",
+    "pergunta": "O Power BI tem muitas funções, permitindo, dessa forma, que o usuário do negócio tenha mais conexão com seus dados e obtenha respostas mais rápidas e da melhor forma. Sobre o contexto de funções do Power BI, qual o principal objetivo da criação e da configuração de um dashboard?",
+    "respostas": [
+      "O principal objetivo é auxiliar nas edições de dados por meio do editor do Power Query.",
+      "O principal objetivo é realizar a comparação de valores diante de suas métricas ao longo de determinado período.",
+      "O principal objetivo é a obtenção de dados por meio de uma página da Web pelo link de acesso.",
+      "O principal objetivo é facilitar a visualização e o entendimento das informações da organização, bem como facilitar as tomadas de decisões.",
+      "O principal objetivo é a utilização para pontuar dados em um eixo vertical e em um horizontal visando exibir o quanto uma variável é afetada por outra."
+    ],
+    "respostaCorreta": "O principal objetivo é facilitar a visualização e o entendimento das informações da organização, bem como facilitar as tomadas de decisões.",
+    "justificativa": "O principal objetivo do dashboard é facilitar a visualização e o entendimento das informações da organização, bem como as tomadas de decisões. Elementos visuais como gráficos e indicadores de gestão permitem que tanto os gestores quanto sua equipe consigam monitorar o andamento de metas e resultados com clareza, pois são elementos altamente interativos, dinâmicos, customizáveis e intuitivos. Recurso para transformar colunas em linhas: o principal objetivo é auxiliar nas edições de dados por meio do editor do Power Query. Recurso Medidores e Cartões de Único Número: o principal objetivo é realizar a comparação de valores diante de suas métricas ao longo de determinado período. Recurso Coletar Dados da Web: o principal objetivo é a obtenção de dados por meio de uma página da Web pelo link de acesso. Recurso Gráfico de Dispersão: o principal objetivo é a utilização para pontuar dados em um eixo vertical e em um horizontal visando exibir o quanto uma variável é afetada por outra."
+  },
+  {
+    "id": 24,
+    "categoria": "UA",
+    "pergunta": "Analise as afirmações sobre o Bl e julgue verdadeiro (V) ou falso (F):\n( ) O BI abrange uma grande variedade de tecnologias e aplicativos para gerenciar parte do ciclo de vida dos dados.\n( ) A implementação de Bl em uma organização envolve a captura não apenas dos dados corporativos, mas também do conhecimento sobre OS dados.\n( ) O foco das ferramentas de Bl está na automação operacional e no relatório.\n( ) Existem somente três componentes básicos que todo ambiente de Bl deve fornecer: banco de dados, consulta de dados e ferramentas de análise e de apresentação e visualização de dados.\nA sequência correta é:",
+    "respostas": [
+      "V, V, F, F.",
+      "F, F, V, F.",
+      "F, V, F, F.",
+      "V, V, F, V.",
+      "F, F, V, V."
+    ],
+    "respostaCorreta": "F, V, F, F.",
+    "justificativa": "A implementação de Bl em uma organização envolve a captura não apenas dos dados corporativos, mas também do conhecimento sobre os dados, pois, ao criar um dashboard, por exemplo, o usuário deverá saber que dados deverão ser apresentados e o que se espera desse dashboard, levando em consideração qual a mensagem que está tentando transmitir e que público deseja atingir. O BI é capaz de gerenciar todo o ciclo de vida dos dados, e não apenas uma parte. O foco do Bl é no monitoramento de indicadores, e não apenas em relatórios. Os componentes de Bl são: fontes de dados, Data Warehouse (DWH), Online Analytical Processing (OLAP), Data Mining, Extract, Transform, Load (ETL) e ferramentas de visualização."
+  },
+  {
+    "id": 25,
+    "categoria": "UA",
+    "pergunta": "O Power BI é uma ferramenta de visualização e criação de relatório de dados baseada em nuvem, a qual possibilita que os usuários gerem relatórios on-line. Depois que os relatórios são gerados, os usuários podem compartilhá-los com seus colegas no local de trabalho. Analise as seguintes afirmativas sobre os recursos do Power BI:\nI - Permite que os usuários transformem dados em recursos visuais e os compartilhem com colegas.\nII - Permite que os usuários explorem e analisem dados de apenas uma fonte.\nIII - Depois que uma entrega é feita, os usuários podem exibi-la em vários dispositivos compatíveis com o aplicativo Power Bl.\nIV - Permite que os usuários expandam os compartilhamentos nas organizações com governança e segurança integradas.\nQuais afirmativas estão corretas?",
+    "respostas": [
+      "I, II, III e IV.",
+      "I, II e III.",
+      "I, II e IV.",
+      "I, III e IV.",
+      "II, III e IV."
+    ],
+    "respostaCorreta": "I, III e IV.",
+    "justificativa": "Dentre os diversos recursos do Power BI, podem-se citar três. Há a permissão para que o usuário transforme seus dados em recursos visuais, possibilitando, dessa forma, que sejam compartilhados com os demais colegas dentro da organização com governança e segurança integradas. Outro recurso interessante envolvendo o compartilhamento de um recurso visual é a possibilidade de acesso dele por meio de dispositivos compatíveis com o Power Bl. Podem-se citar como exemplos de dispositivos móveis acessíveis ao Power BI o sistema iOS (iPad, iPhone, iPod Touch ou Apple Watch), o telefone ou tablet Android ou dispositivo com Windows 10. Uma de suas grandes vantagens é permitir que os usuários explorem e analisem dados de todas as fontes (em uma exibição all-in-one)."
+  }, {
+    "id": 1,
+    "categoria": "slide",
+    "pergunta": "Qual é a principal função do gráfico de linha?",
+    "respostas": [
+      "Representar proporções relativas de um todo.",
+      "Comparar quantidades entre categorias.",
+      "Mostrar variação ou tendência de dados ao longo do tempo.",
+      "Indicar a frequência de dados em intervalos.",
+      "Evidenciar volume ou proporção ao longo do tempo."
+    ],
+    "respostaCorreta": "Mostrar variação ou tendência de dados ao longo do tempo.",
+    "justificativa": "O gráfico de linha mostra a variação ou a tendência dos dados ao longo do tempo, conectando pontos sequenciais."
+  },
+  {
+    "id": 2,
+    "categoria": "slide",
+    "pergunta": "Qual é a diferença fundamental entre métricas e indicadores (KPIs)?",
+    "respostas": [
+      "Métricas medem aspectos estratégicos, e indicadores são dados brutos.",
+      "Métricas são usadas apenas para rastrear progresso, e indicadores para identificar problemas.",
+      "Métricas são dados isolados, e indicadores os interpretam para ajudar na tomada de decisões.",
+      "Métricas são usadas no planejamento financeiro, e indicadores no comercial.",
+      "Métricas são usadas em dashboards, e indicadores em relatórios."
+    ],
+    "respostaCorreta": "Métricas são dados isolados, e indicadores os interpretam para ajudar na tomada de decisões.",
+    "justificativa": "Métricas são números ou dados brutos que medem aspectos específicos, enquanto indicadores (KPIs) combinam métricas para avaliar o desempenho estratégico. A diferença é que as métricas são dados isolados, e os indicadores interpretam esses dados para auxiliar nas decisões."
+  },
+  {
+    "id": 3,
+    "categoria": "slide",
+    "pergunta": "Qual a principal função da prototipagem no processo de desenvolvimento de dashboards?",
+    "respostas": [
+      "Definir o layout e o fluxo do dashboard, focando na funcionalidade.",
+      "Exibir indicadores-chave visualmente para facilitar decisões.",
+      "Testar a usabilidade e obter feedback antes do desenvolvimento final.",
+      "Evitar o excesso de dados que causa confusão.",
+      "Gerar ideias sobre o que deve ser medido."
+    ],
+    "respostaCorreta": "Testar a usabilidade e obter feedback antes do desenvolvimento final.",
+    "justificativa": "A prototipagem é uma evolução do wireframe, com visual e interatividade, utilizada para testar a usabilidade e obter feedback antes do desenvolvimento final."
+  },
+  {
+    "id": 4,
+    "categoria": "slide",
+    "pergunta": "Qual das seguintes afirmações melhor define o conceito de Business Intelligence (BI)?",
+    "respostas": [
+      "É um processo para criar gráficos e relatórios simples.",
+      "É uma ferramenta utilizada apenas para monitorar vendas e finanças.",
+      "É o processo de coletar, organizar e analisar dados para apoiar decisões estratégicas.",
+      "É uma ferramenta que transforma dados operacionais em insights para monitoramento.",
+      "É um método para criar metas e métricas de sucesso em projetos."
+    ],
+    "respostaCorreta": "É o processo de coletar, organizar e analisar dados para apoiar decisões estratégicas.",
+    "justificativa": "BI é o processo de coletar, organizar e analisar dados para apoiar decisões estratégicas. Ele transforma dados operacionais em insights que mostram o desempenho e orientam as ações."
+  },
+  {
+    "id": 5,
+    "categoria": "slide",
+    "pergunta": "Qual critério do método SMART se refere a ter um prazo definido para alcançar uma meta?",
+    "respostas": [
+      "S (Específica)",
+      "M (Mensurável)",
+      "A (Alcançável)",
+      "R (Relevante)",
+      "T (Temporal)"
+    ],
+    "respostaCorreta": "T (Temporal)",
+    "justificativa": "A letra 'T' do método SMART representa 'Temporal', que significa estabelecer um prazo definido para alcançar a meta."
+  },
+  {
+    "id": 6,
+    "categoria": "slide",
+    "pergunta": "Qual é a principal técnica de levantamento de requisitos que envolve analisar como os processos funcionam no dia a dia?",
+    "respostas": [
+      "Entrevistas",
+      "Questionários",
+      "Observação",
+      "Brainstorming",
+      "Workshops JAD"
+    ],
+    "respostaCorreta": "Observação",
+    "justificativa": "A técnica de levantamento de requisitos 'Observação' é descrita como a análise de como os processos funcionam no dia a dia."
+  },
+  {
+    "id": 7,
+    "categoria": "slide",
+    "pergunta": "O que são dados não estruturados?",
+    "respostas": [
+      "Dados organizados em tabelas, colunas e linhas.",
+      "Dados que possuem alguma organização, mas sem estrutura fixa.",
+      "Dados brutos e complexos de processar automaticamente.",
+      "Dados com formato fixo e fácil de processar.",
+      "Dados que representam categorias ou grupos."
+    ],
+    "respostaCorreta": "Dados brutos e complexos de processar automaticamente.",
+    "justificativa": "Dados não estruturados são dados brutos e complexos de processar automaticamente, pois não possuem um formato predefinido."
+  },
+  {
+    "id": 8,
+    "categoria": "slide",
+    "pergunta": "Qual é a principal característica dos dados categóricos?",
+    "respostas": [
+      "Podem ser medidos e operados matematicamente.",
+      "Representam categorias ou grupos sem relação numérica.",
+      "São organizados em tabelas, colunas e linhas.",
+      "Possuem alguma organização, mas sem estrutura fixa.",
+      "São dados brutos e complexos de processar."
+    ],
+    "respostaCorreta": "Representam categorias ou grupos sem relação numérica.",
+    "justificativa": "Dados categóricos representam categorias ou grupos sem uma relação numérica entre eles."
+  },
+  {
+    "id": 9,
+    "categoria": "slide",
+    "pergunta": "A pirâmide DICS é um modelo conceitual para quê?",
+    "respostas": [
+      "Para gerenciar mudanças em processos organizacionais.",
+      "Para a criação de metas e métricas SMART.",
+      "Para a identificação de fraudes em vendas.",
+      "Para organizar tipos de dados e ajudar na definição de indicadores.",
+      "Para o planejamento estratégico de uma instituição."
+    ],
+    "respostaCorreta": "Para organizar tipos de dados e ajudar na definição de indicadores.",
+    "justificativa": "A pirâmide DICS é um modelo conceitual para organizar tipos de dados e apoiar a definição dos indicadores certos conforme a natureza dos dados."
+  },
+  {
+    "id": 10,
+    "categoria": "slide",
+    "pergunta": "Em um supermercado, qual seria um exemplo de indicador numérico?",
+    "respostas": [
+      "Seção com maior volume de vendas.",
+      "Tipo de prato mais pedido.",
+      "Receita total diária.",
+      "Categoria de material mais vendida.",
+      "Modalidade com maior número de inscritos."
+    ],
+    "respostaCorreta": "Receita total diária.",
+    "justificativa": "No cenário de um supermercado, a receita total diária é um exemplo de indicador numérico."
+  },
+  {
+    "id": 11,
+    "categoria": "slide",
+    "pergunta": "Qual tipo de dado é representado por arquivos XML e JSON?",
+    "respostas": [
+      "Estruturados",
+      "Semi-estruturados",
+      "Não estruturados",
+      "Categóricos",
+      "Numéricos"
+    ],
+    "respostaCorreta": "Semi-estruturados",
+    "justificativa": "Arquivos XML e JSON são exemplos de dados semi-estruturados, pois possuem alguma organização, mas sem uma estrutura fixa."
+  },
+  {
+    "id": 12,
+    "categoria": "slide",
+    "pergunta": "O que são wireframes em boas práticas de dashboards?",
+    "respostas": [
+      "Interfaces que exibem indicadores visualmente.",
+      "Esboços estruturais que definem layout e fluxo, focados em funcionalidade.",
+      "A evolução do wireframe, com visual e interatividade.",
+      "Ferramentas para coletar e organizar dados.",
+      "Modelos visuais para validar requisitos."
+    ],
+    "respostaCorreta": "Esboços estruturais que definem layout e fluxo, focados em funcionalidade.",
+    "justificativa": "Wireframes são esboços estruturais que definem o layout e o fluxo, com foco na funcionalidade e não na estética."
+  },
+  {
+    "id": 13,
+    "categoria": "slide",
+    "pergunta": "Qual tipo de gráfico é ideal para comparar quantidades entre diferentes categorias?",
+    "respostas": [
+      "Gráfico de Linha",
+      "Gráfico de Pizza",
+      "Gráfico de Colunas/Barras",
+      "Gráfico de Área",
+      "Histograma"
+    ],
+    "respostaCorreta": "Gráfico de Colunas/Barras",
+    "justificativa": "O gráfico de colunas/barras é usado para comparar quantidades entre categorias."
+  },
+  {
+    "id": 14,
+    "categoria": "slide",
+    "pergunta": "Qual técnica de levantamento de requisitos envolve a criação de modelos visuais para validação?",
+    "respostas": [
+      "Análise de Documentos",
+      "Entrevistas",
+      "Observação",
+      "Prototipação",
+      "Workshops JAD"
+    ],
+    "respostaCorreta": "Prototipação",
+    "justificativa": "A Prototipação é a técnica de levantamento de requisitos que consiste na criação de modelos visuais para validar os requisitos com os stakeholders."
+  },
+  {
+    "id": 15,
+    "categoria": "slide",
+    "pergunta": "No contexto do Business Intelligence, qual a principal diferença entre um gráfico de linha e um gráfico de área?",
+    "respostas": [
+      "O gráfico de linha é usado para dados numéricos, e o de área para dados categóricos.",
+      "O gráfico de linha mostra valores pontuais, e o de área mostra proporções.",
+      "O gráfico de linha mostra tendência, e o de área enfatiza volume ao longo do tempo.",
+      "O gráfico de linha conecta pontos sequenciais, e o de área usa barras justapostas.",
+      "O gráfico de linha é usado para dados operacionais, e o de área para dados estratégicos."
+    ],
+    "respostaCorreta": "O gráfico de linha mostra tendência, e o de área enfatiza volume ao longo do tempo.",
+    "justificativa": "O gráfico de linha mostra a variação ou a tendência de dados ao longo do tempo, enquanto o gráfico de área é parecido com o de linha, mas com a área preenchida para evidenciar volume ou proporção ao longo do tempo."
+  }
+]
